@@ -1,30 +1,93 @@
 \cleardoublepage % memastikan bab baru dimulai di halaman ganjil (kanan)
+\providecommand{\verifikasi}[1]{\textit{[Perlu diverifikasi: #1]}}
+% Fallback agar gaya biblatex yang lebih lama tetap dapat memproses tanggal APA.
+\providecommand{\datecircaprint}{}
+\providecommand{\mkbibdateapalongextra}[4]{\mkbibdateapalong{#1}{#2}{#3}}
 \chapter{PENDAHULUAN}
 \label{chap:pendahuluan}
 % --- Latar Belakang ---
 \section{Latar Belakang}
-\label{sec:latar_belakang}
-Tuliskanlah latar belakang dari pelaksanaan kerja praktik (KP) di perusahaan dan substansi yang digeluti berkaitan dengan tujuan, misi, visi atau fungsi perusahaan. Jelaskan pula alasan mengapa perusahaan tersebut dipilih sebagai tempat pelaksanaan kerja praktik.
+\label{sec:latar-belakang}
 
-Untuk menuliskan paragraf berikutnya berikan jarak seperti contoh pada template ini. Sebuah paragraf hendaknya mengandung satu pokok pikiran dan beberapa kalimat gagasan pendukung.
-Paragraf berikutnya dapat dituliskan di sini. Pastikan setiap paragraf memiliki kesatuan ide yang jelas dan mendukung topik utama dari latar belakang kerja praktik ini.
+Perkembangan teknologi informasi (TI) dan kecerdasan buatan (\textit{artificial intelligence}, AI) telah mengubah cara industri manufaktur menjalankan proses produksi, pengendalian kualitas, dan pengawasan keselamatan kerja. Teknologi \textit{computer vision}, misalnya, memungkinkan kamera tidak hanya merekam kejadian, tetapi juga mengenali objek dan kondisi secara otomatis sehingga dapat membantu manusia dalam pekerjaan yang menuntut pengamatan terus-menerus. Di sisi lain, kebutuhan operasional sehari-hari di perusahaan manufaktur, seperti pencatatan, pengelolaan perangkat, dan perbaikan sistem yang sudah berjalan, juga memerlukan dukungan TI yang andal. Kedua kebutuhan tersebut menjadikan lingkungan industri sebagai tempat yang tepat bagi mahasiswa Sistem dan Teknologi Informasi untuk menerapkan ilmunya pada permasalahan nyata.
+
+Kerja praktik (KP) pada mata kuliah II4090 Kerja Praktik di Program Studi Sistem dan Teknologi Informasi, Sekolah Teknik Elektro dan Informatika, Institut Teknologi Bandung, dirancang untuk memberi mahasiswa pengalaman tersebut. Melalui KP, mahasiswa diharapkan mampu berkomunikasi secara efektif di tempat kerja, menerapkan pengetahuan dan keterampilan sistem dan teknologi informasi secara profesional di lingkungan dunia nyata dengan mematuhi aturan dan etika tempat kerja, serta bekerja secara kolaboratif sebagai anggota tim. Oleh karena itu, laporan ini tidak hanya memaparkan hasil pekerjaan, tetapi juga proses, peran, keputusan, dan sikap profesional penulis selama pelaksanaan KP.
+
+Penulis melaksanakan KP sebagai \textit{IT \& AI Intern} di PT Astra Juoku Indonesia melalui Program Astra Ottoprentice yang diselenggarakan oleh PT Astra Otoparts Tbk. PT Astra Juoku Indonesia merupakan perusahaan patungan yang bergerak di bidang manufaktur komponen lampu kendaraan dan berlokasi di Karawang, Jawa Barat \parencite{kompas2015juoku,bisnis2015juoku}. Selama pelaksanaan KP, penulis mengerjakan beberapa proyek dengan tingkat kompleksitas teknis yang berbeda, yaitu pengembangan sistem deteksi kepatuhan pemakaian helm berbasis \textit{computer vision}, penambahan fitur pada sistem pemeriksaan kualitas, pengembangan aplikasi pencatatan distribusi susu dan makanan ringan, serta dukungan terhadap sistem pengecekan dan operasional TI perusahaan.
+
+Perusahaan ini dipilih sebagai tempat pelaksanaan KP karena menyediakan kesempatan untuk menerapkan AI, khususnya \textit{computer vision}, pada kebutuhan nyata lingkungan manufaktur, sekaligus terlibat dalam pekerjaan TI yang beragam, mulai dari pengembangan solusi hingga dukungan operasional. Ragam pekerjaan tersebut sejalan dengan kompetensi yang dipelajari di Program Studi Sistem dan Teknologi Informasi. \verifikasi{sesuaikan alasan pemilihan perusahaan dengan alasan yang sebenarnya, termasuk alasan mengikuti Program Astra Ottoprentice}
 
 \section{Tempat dan Waktu Pelaksanaan}
-\label{sec:tempat_waktu}
-Tuliskan nama perusahaan tempat pelaksanaan kerja praktik beserta alamat lengkapnya. Jelaskan juga periode pelaksanaan kerja praktik, termasuk tanggal mulai dan tanggal selesai.
+\label{sec:tempat-waktu}
+
+Kerja praktik dilaksanakan di PT Astra Juoku Indonesia yang beralamat di Kawasan Industri Mitra Karawang, Lot D No.~6, Karawang, Jawa Barat 41363 \parencite{emis-juoku}. \verifikasi{pastikan alamat lengkap dan lokasi penempatan penulis}. Kegiatan dimulai pada tanggal 22 Juni 2026 dan berlangsung selama sembilan minggu sesuai dengan linimasa kegiatan yang disajikan pada Bab~\ref{chap:pekerjaan}. \verifikasi{tanggal berakhirnya KP dan pola hari kerja}. Rincian informasi pelaksanaan disajikan pada Tabel~\ref{tab:info-pelaksanaan}.
+
+\begin{table}[t]
+  \centering
+  \caption{Informasi pelaksanaan kerja praktik}
+  \label{tab:info-pelaksanaan}
+  \begin{tabularx}{\textwidth}{|l|X|}
+    \hline
+    \textbf{Keterangan} & \textbf{Uraian} \\
+    \hline
+    Nama mahasiswa & Sharon Darma Putra (NIM 18223107) \\
+    \hline
+    Program studi & Sistem dan Teknologi Informasi, Sekolah Teknik Elektro dan Informatika, Institut Teknologi Bandung \\
+    \hline
+    Perusahaan & PT Astra Juoku Indonesia \\
+    \hline
+    Program & Astra Ottoprentice, diselenggarakan oleh PT Astra Otoparts Tbk \\
+    \hline
+    Posisi & \textit{IT \& AI Intern} \\
+    \hline
+    Periode & 22 Juni 2026 sampai dengan \verifikasi{tanggal selesai} \\
+    \hline
+    Unit kerja & \verifikasi{nama departemen/unit} \\
+    \hline
+    Pembimbing lapangan & \verifikasi{nama dan jabatan pembimbing lapangan} \\
+    \hline
+    Dosen pembimbing KP & \verifikasi{nama dosen KP} \\
+    \hline
+  \end{tabularx}
+\end{table}
 
 \section{Ruang Lingkup Kerja Praktik}
-Tuliskan ruang lingkup kerja praktik yang dikerjakan di perusahaan, termasuk bidang atau area kerja yang menjadi fokus utama selama pelaksanaan KP. Jelaskan juga tugas-tugas atau proyek-proyek spesifik yang ditangani selama kerja praktik berlangsung.
-Deskripsi pekerjaan yang lengkap dapat dijelaskan di Bab \ref{chap:judul-pekerjaan}.
+\label{sec:ruang-lingkup}
+
+\subsection{Tujuan Kerja Praktik}
+
+Tujuan pelaksanaan kerja praktik ini adalah sebagai berikut.
+\begin{enumerate}
+  \item Menerapkan pengetahuan dan keterampilan sistem dan teknologi informasi, khususnya \textit{computer vision}, pengembangan aplikasi, dan integrasi perangkat keras dan perangkat lunak, pada kebutuhan nyata perusahaan manufaktur.
+  \item Memahami cara menerjemahkan kebutuhan operasional pengguna, yang tidak selalu terdefinisi dengan lengkap, menjadi solusi teknis yang dapat digunakan.
+  \item Berkomunikasi dan berkolaborasi secara efektif dengan pembimbing, pengguna, dan rekan kerja di lingkungan kerja industri.
+  \item Menerapkan sikap profesional serta mematuhi aturan dan etika tempat kerja, termasuk ketentuan kerahasiaan informasi perusahaan.
+\end{enumerate}
+
+\subsection{Ruang Lingkup Pekerjaan}
+
+Bidang kerja yang menjadi fokus selama KP mencakup (1) pengembangan model AI berbasis \textit{computer vision}, (2) perbaikan dan pengembangan sistem yang telah ada, termasuk \textit{debugging}, (3) pengembangan aplikasi untuk proses operasional, (4) integrasi perangkat keras dan perangkat lunak, serta (5) dukungan operasional TI. Pekerjaan spesifik yang ditangani adalah sebagai berikut.
+\begin{enumerate}
+  \item Pengembangan sistem deteksi kepatuhan pemakaian helm berbasis AI pada area mesin injeksi, yang merupakan proyek utama.
+  \item Perbaikan dan penambahan fitur penguncian (\textit{locking system}) pada sistem pemeriksaan kualitas K2V.
+  \item Pengembangan aplikasi pencatatan distribusi susu dan makanan ringan.
+  \item Dukungan berupa \textit{debugging}, konfigurasi, dan perbaikan pada sistem pengecekan DM022.
+  \item Dukungan operasional TI, antara lain pendataan perangkat dan penyettingan telepon pintar.
+\end{enumerate}
+Uraian lengkap setiap pekerjaan disajikan pada Bab~\ref{chap:pekerjaan}.
+
+\subsection{Batasan dan Kerahasiaan Informasi}
+
+Sesuai dengan ketentuan perusahaan dan arahan dosen KP, laporan ini berfokus pada proses pelaksanaan pekerjaan, yaitu peran penulis, tahapan kerja, pengambilan keputusan, dan sikap profesional, dan bukan pada cara pembuatan produk secara terperinci. Informasi yang oleh perusahaan dianggap rahasia, seperti rincian proses produksi, arsitektur internal sistem, dan data operasional, tidak dicantumkan atau disajikan secara umum. Dokumentasi visual yang memuat informasi sensitif tidak disertakan, dan pernyataan resmi mengenai kerahasiaan data dilampirkan pada laporan ini. \verifikasi{lampirkan surat pernyataan kerahasiaan/NDA dan sebutkan nomor lampirannya}
 
 \section{Sistematika Penulisan}
-Tuliskan sistematika penulisan laporan kerja praktik ini. Jelaskan secara singkat isi dari setiap bab yang ada dalam laporan ini, sehingga pembaca dapat memahami struktur dan alur penyajian laporan kerja praktik secara keseluruhan.
-Misalnya:
+\label{sec:sistematika}
+
+Laporan kerja praktik ini disusun dengan sistematika sebagai berikut.
 \begin{itemize}
-    \item Bab I Pendahuluan: Berisi latar belakang, tempat dan waktu pelaksanaan, ruang lingkup kerja praktik, dan sistematika penulisan laporan.
-    \item Bab II Organisasi dan Lingkungan Kerja Praktik: Menjelaskan profil perusahaan, struktur organisasi, dan lingkungan kerja di perusahaan tempat pelaksanaan kerja praktik.
-    \item Bab III Deskripsi Pekerjaan: Menguraikan tugas-tugas dan proyek yang dikerjakan selama kerja praktik.
-    \item Bab IV Penutup: Menyajikan ringkasan hasil kerja praktik dan pengalaman yang diperoleh.
-    \item Lampiran: Berisi dokumen pendukung seperti foto, diagram, atau data lain yang relevan dengan kerja praktik.
+  \item Bab~I Pendahuluan: berisi latar belakang, tempat dan waktu pelaksanaan, ruang lingkup kerja praktik, dan sistematika penulisan laporan.
+  \item Bab~II Organisasi atau Lingkungan Kerja Praktik: menjelaskan profil perusahaan, struktur organisasi, unit kerja, dan lingkungan kerja tempat pelaksanaan kerja praktik.
+  \item Bab~III Pelaksanaan Pekerjaan: menguraikan proses pelaksanaan setiap pekerjaan, mencakup peran penulis, tahapan, keputusan teknis, hasil, keterbatasan, serta penerapan komunikasi, kolaborasi, dan etika profesi.
+  \item Bab~IV Penutup: menyajikan rangkuman pelaksanaan dan hasil pekerjaan, evaluasi diri, saran, dan ucapan terima kasih.
+  \item Lampiran: berisi dokumen pendukung, seperti konfigurasi pelatihan model dan pernyataan kerahasiaan.
 \end{itemize}
-Pastikan setiap bab dijelaskan secara singkat namun jelas agar pembaca dapat memahami isi laporan kerja praktik secara keseluruhan.

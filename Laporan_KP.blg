@@ -1,0 +1,28 @@
+[0] Config.pm:328> INFO - This is Biber 2.21
+[0] Config.pm:331> INFO - Logfile is 'Laporan_KP.blg'
+[60] biber-darwin:342> INFO - === Sat Nov 28, 2026, 14:06:20
+[76] Biber.pm:421> INFO - Reading 'Laporan_KP.bcf'
+[156] Biber.pm:1002> INFO - Found 5 citekeys in bib section 0
+[174] Biber.pm:4487> INFO - Processing section 0
+[182] Biber.pm:4678> INFO - Looking for bibtex file 'daftar-pustaka.bib' for section 0
+[183] bibtex.pm:1713> INFO - LaTeX decoding ...
+[191] bibtex.pm:1519> INFO - Found BibTeX data source 'daftar-pustaka.bib'
+[230] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
+[230] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[230] Biber.pm:4307> INFO - Sorting list 'apa/apasortcite//global/global/global' of type 'entry' with template 'apa' and locale 'indonesian'
+[230] Biber.pm:4313> INFO - No sort tailoring available for locale 'indonesian'
+[239] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
+[239] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[239] Biber.pm:4307> INFO - Sorting list 'apa/global//global/global/global' of type 'entry' with template 'apa' and locale 'indonesian'
+[239] Biber.pm:4313> INFO - No sort tailoring available for locale 'indonesian'
+[246] bbl.pm:676> INFO - Writing 'Laporan_KP.bbl' with encoding 'UTF-8'
+[249] bbl.pm:779> INFO - Output to Laporan_KP.bbl
+[249] Biber.pm:132> WARN - online entry 'kompas2015juoku' (daftar-pustaka.bib): Invalid format '2015-04-10' of date field 'date' - ignoring
+[249] Biber.pm:132> WARN - online entry 'kompas2015juoku' (daftar-pustaka.bib): Invalid format '2026-11-28' of date field 'urldate' - ignoring
+[249] Biber.pm:132> WARN - online entry 'bisnis2015juoku' (daftar-pustaka.bib): Invalid format '2015-04-09' of date field 'date' - ignoring
+[249] Biber.pm:132> WARN - online entry 'bisnis2015juoku' (daftar-pustaka.bib): Invalid format '2026-11-28' of date field 'urldate' - ignoring
+[249] Biber.pm:132> WARN - online entry 'emis-juoku' (daftar-pustaka.bib): Invalid format '2024-02-28' of date field 'date' - ignoring
+[249] Biber.pm:132> WARN - online entry 'emis-juoku' (daftar-pustaka.bib): Invalid format '2026-11-28' of date field 'urldate' - ignoring
+[249] Biber.pm:132> WARN - I didn't find a database entry for 'laudon2020' (section 0)
+[249] Biber.pm:132> WARN - I didn't find a database entry for 'pressman2019' (section 0)
+[249] Biber.pm:134> INFO - WARNINGS: 8
